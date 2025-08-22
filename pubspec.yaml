@@ -1,0 +1,19 @@
+name: background_upload_demo
+description: Background video upload with notifications (background_downloader + flutter_local_notifications)
+publish_to: "none"
+
+version: 1.0.0
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  background_downloader: ^8.0.0
+  flutter_local_notifications: ^17.2.1
+  path_provider: ^2.1.3
+  image_picker: ^1.1.2
+
+flutter:
+  uses-material-design: true
